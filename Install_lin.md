@@ -1,4 +1,4 @@
-#Linux版インストール手順
+# Linux版インストール手順
 
 ## 0. 前提条件
 ここでは[CentOS 7](https://www.centos.org/)を対象とします。

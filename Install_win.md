@@ -1,4 +1,4 @@
-#Windows版インストール手順
+# Windows版インストール手順
 
 ## 0. 前提条件
 opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www.microsoft.com/ja-jp/dev/default.aspx)に含まれるCLコンパイラを利用しています。
