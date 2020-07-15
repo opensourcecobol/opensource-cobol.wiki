@@ -118,7 +118,7 @@ opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www
 |パス|概要|
 |---|---|
 |COB_CFLAGS|"-I D:\\osscobol\\include"|
-|COB_LIBS|"D:\\osscobol\\lib"|
+|COB_LIBS|"D:\\osscobol\\lib\\libcob.lib D:\\osscobol\\lib\\mpir.lib"|
 |COB_CONFIG_DIR|"D:\\osscobol\\share\\config"|
 
 ![defaultsファイル](https://github.com/opensourcecobol/opensource-cobol/wiki/image/oscobol/defaults.jpg)
