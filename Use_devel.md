@@ -35,7 +35,7 @@ git clone https://github.com/opensourcecobol/opensource-cobol-devel.git
 cd opensource-cobol-devel/
 ```
 
-Docker Compose用の定義ファイル（docker-compose.yml）では、opensource COBOL実行用コンテナ`oscobol`と、Postgresql実行用コンテナ`db`を定義しています。
+Docker Compose用の定義ファイル（docker-compose.yml）では、opensource COBOL実行用コンテナ`oscobol`と、Postgresql実行用コンテナ`db`を定義しています。    
 ※Docker Imageの変更に伴い、docker-compose.ymlにenvironment以下を追記する必要があります。パスワードの設定が推奨されています[（https://github.com/docker-library/postgres/issues/681）](https://github.com/docker-library/postgres/issues/681)。
 
 ```
