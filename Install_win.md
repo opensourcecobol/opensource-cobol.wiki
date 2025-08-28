@@ -21,7 +21,7 @@ opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www
 
 ### 1.1.  MPIRのインストール
 
-* [MPIR](http://mpir.org/)のページからダウンロードをします。
+* [MPIR](https://web.archive.org/web/20220204054313/http://www.mpir.org/)のページからダウンロードをします。
 
 * 圧縮ファイルの展開後"build.vc10\mpir.sln"をVisual Studioで開きます
 ![mpirディレクトリ](https://github.com/opensourcecobol/opensource-cobol/wiki/image/mpir/mpir-dir.png)
